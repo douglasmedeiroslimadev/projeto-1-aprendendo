@@ -1,1 +1,6 @@
+<<<<<<< HEAD
 Olá, meu nome é douglas. Medeiros
+=======
+Olá, meu nome é douglas.
+Olá, sou nova linha.
+>>>>>>> a30d8a435871cacd1e4c365b4ec49c0f79ffd460
